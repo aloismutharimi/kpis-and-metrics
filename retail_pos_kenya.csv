@@ -1,0 +1,501 @@
+transaction_id,datetime,product,department,quantity,unit_price,line_total,payment
+500001,2026-09-05 09:19:00,Burger Patties,Grilling,1,1298.7,1298.7,Mpesa
+500001,2026-09-05 09:19:00,Cheese Slices,Grilling,3,518.7,1556.1,Cash
+500001,2026-09-05 09:19:00,Ketchup,Grilling,1,388.7,388.7,Card
+500001,2026-09-05 09:19:00,Tortilla Chips,Snacks,1,453.7,453.7,Card
+500002,2026-09-05 13:24:00,Dish Soap,Cleaning,1,453.7,453.7,Mpesa
+500002,2026-09-05 13:24:00,Trash Bags,Cleaning,3,1168.7,3506.1,Mpesa
+500003,2026-09-05 07:56:00,Coffee,Breakfast,1,1168.7,1168.7,Mpesa
+500003,2026-09-05 07:56:00,Creamer,Breakfast,1,427.7,427.7,Cash
+500003,2026-09-05 07:56:00,Cream Cheese,Breakfast,1,362.7,362.7,Card
+500003,2026-09-05 07:56:00,Salsa,Snacks,1,518.7,518.7,Card
+500003,2026-09-05 07:56:00,Guacamole,Snacks,3,583.7,1751.1,Mpesa
+500004,2026-09-05 15:29:00,Spaghetti,Pasta Night,1,258.7,258.7,Cash
+500005,2026-09-05 11:22:00,Apples,Produce,1,518.7,518.7,Cash
+500005,2026-09-05 11:22:00,Spinach,Produce,1,388.7,388.7,Mpesa
+500006,2026-09-05 14:07:00,Baby Food,Baby,1,167.7,167.7,Mpesa
+500007,2026-09-05 14:15:00,Coffee,Breakfast,1,1168.7,1168.7,Mpesa
+500007,2026-09-05 14:15:00,Creamer,Breakfast,2,427.7,855.4,Mpesa
+500007,2026-09-05 14:15:00,Bagels,Breakfast,3,518.7,1556.1,Card
+500008,2026-09-05 06:44:00,Diapers,Baby,1,3248.7,3248.7,Mpesa
+500008,2026-09-05 06:44:00,Baby Wipes,Baby,1,843.7,843.7,Mpesa
+500008,2026-09-05 06:44:00,Baby Food,Baby,1,167.7,167.7,Card
+500009,2026-09-05 15:22:00,Salsa,Snacks,1,518.7,518.7,Mpesa
+500009,2026-09-05 15:22:00,Spaghetti,Pasta Night,3,258.7,776.1,Mpesa
+500009,2026-09-05 15:22:00,Marinara Sauce,Pasta Night,1,453.7,453.7,Mpesa
+500009,2026-09-05 15:22:00,Garlic Bread,Pasta Night,1,388.7,388.7,Mpesa
+500010,2026-09-05 13:26:00,Apples,Produce,3,518.7,1556.1,Card
+500011,2026-09-05 08:45:00,Buns,Grilling,2,323.7,647.4,Mpesa
+500011,2026-09-05 08:45:00,Cheese Slices,Grilling,2,518.7,1037.4,Card
+500011,2026-09-05 08:45:00,Ketchup,Grilling,1,388.7,388.7,Card
+500011,2026-09-05 08:45:00,Dish Soap,Cleaning,1,453.7,453.7,Mpesa
+500012,2026-09-05 14:20:00,Coffee,Breakfast,1,1168.7,1168.7,Card
+500012,2026-09-05 14:20:00,Bagels,Breakfast,1,518.7,518.7,Mpesa
+500012,2026-09-05 14:20:00,Cream Cheese,Breakfast,3,362.7,1088.1,Mpesa
+500012,2026-09-05 14:20:00,Bananas,Produce,2,206.7,413.4,Cash
+500012,2026-09-05 14:20:00,Spinach,Produce,1,388.7,388.7,Cash
+500013,2026-09-05 08:08:00,Paper Towels,Cleaning,1,1038.7,1038.7,Cash
+500013,2026-09-05 08:08:00,Sponges,Cleaning,3,323.7,971.1,Mpesa
+500013,2026-09-05 08:08:00,Spinach,Produce,2,388.7,777.4,Mpesa
+500014,2026-09-05 09:09:00,Diapers,Baby,3,3248.7,9746.1,Card
+500014,2026-09-05 09:09:00,Lotion,Baby,1,778.7,778.7,Mpesa
+500015,2026-09-05 08:15:00,Diapers,Baby,3,3248.7,9746.1,Mpesa
+500015,2026-09-05 08:15:00,Baby Wipes,Baby,1,843.7,843.7,Mpesa
+500015,2026-09-05 08:15:00,Lotion,Baby,1,778.7,778.7,Mpesa
+500016,2026-09-05 13:22:00,Dish Soap,Cleaning,1,453.7,453.7,Cash
+500016,2026-09-05 13:22:00,Sponges,Cleaning,2,323.7,647.4,Mpesa
+500017,2026-09-05 13:33:00,Diapers,Baby,2,3248.7,6497.4,Card
+500017,2026-09-05 13:33:00,Baby Food,Baby,1,167.7,167.7,Mpesa
+500018,2026-09-05 08:39:00,Burger Patties,Grilling,1,1298.7,1298.7,Card
+500018,2026-09-05 08:39:00,Buns,Grilling,1,323.7,323.7,Card
+500019,2026-09-06 05:35:00,Paper Towels,Cleaning,1,1038.7,1038.7,Mpesa
+500019,2026-09-06 05:35:00,Dish Soap,Cleaning,1,453.7,453.7,Cash
+500019,2026-09-06 05:35:00,Sponges,Cleaning,1,323.7,323.7,Card
+500019,2026-09-06 05:35:00,Burger Patties,Grilling,1,1298.7,1298.7,Cash
+500020,2026-09-06 14:33:00,Burger Patties,Grilling,1,1298.7,1298.7,Cash
+500020,2026-09-06 14:33:00,Buns,Grilling,1,323.7,323.7,Card
+500020,2026-09-06 14:33:00,Cheese Slices,Grilling,1,518.7,518.7,Cash
+500020,2026-09-06 14:33:00,Ketchup,Grilling,1,388.7,388.7,Mpesa
+500020,2026-09-06 14:33:00,Diapers,Baby,2,3248.7,6497.4,Mpesa
+500020,2026-09-06 14:33:00,Baby Wipes,Baby,1,843.7,843.7,Mpesa
+500021,2026-09-06 15:07:00,Burger Patties,Grilling,1,1298.7,1298.7,Mpesa
+500021,2026-09-06 15:07:00,Cheese Slices,Grilling,2,518.7,1037.4,Mpesa
+500021,2026-09-06 15:07:00,Paper Towels,Cleaning,2,1038.7,2077.4,Mpesa
+500021,2026-09-06 15:07:00,Dish Soap,Cleaning,1,453.7,453.7,Cash
+500021,2026-09-06 15:07:00,Sponges,Cleaning,1,323.7,323.7,Mpesa
+500021,2026-09-06 15:07:00,Trash Bags,Cleaning,1,1168.7,1168.7,Mpesa
+500021,2026-09-06 15:07:00,Apples,Produce,1,518.7,518.7,Card
+500022,2026-09-06 14:12:00,Marinara Sauce,Pasta Night,1,453.7,453.7,Mpesa
+500022,2026-09-06 14:12:00,Parmesan,Pasta Night,1,713.7,713.7,Cash
+500022,2026-09-06 14:12:00,Paper Towels,Cleaning,1,1038.7,1038.7,Mpesa
+500022,2026-09-06 14:12:00,Dish Soap,Cleaning,1,453.7,453.7,Cash
+500022,2026-09-06 14:12:00,Sponges,Cleaning,1,323.7,323.7,Card
+500023,2026-09-06 05:12:00,Spaghetti,Pasta Night,3,258.7,776.1,Mpesa
+500024,2026-09-06 15:48:00,Spinach,Produce,1,388.7,388.7,Mpesa
+500024,2026-09-06 15:48:00,Cheese Slices,Grilling,1,518.7,518.7,Cash
+500025,2026-09-06 07:14:00,Spaghetti,Pasta Night,1,258.7,258.7,Card
+500025,2026-09-06 07:14:00,Garlic Bread,Pasta Night,1,388.7,388.7,Card
+500025,2026-09-06 07:14:00,Guacamole,Snacks,1,583.7,583.7,Card
+500026,2026-09-06 17:18:00,Dish Soap,Cleaning,1,453.7,453.7,Mpesa
+500026,2026-09-06 17:18:00,Trash Bags,Cleaning,1,1168.7,1168.7,Mpesa
+500026,2026-09-06 17:18:00,Bananas,Produce,2,206.7,413.4,Mpesa
+500026,2026-09-06 17:18:00,Apples,Produce,3,518.7,1556.1,Cash
+500026,2026-09-06 17:18:00,Spinach,Produce,3,388.7,1166.1,Card
+500027,2026-09-06 16:27:00,Salsa,Snacks,1,518.7,518.7,Mpesa
+500027,2026-09-06 16:27:00,Guacamole,Snacks,1,583.7,583.7,Mpesa
+500027,2026-09-06 16:27:00,Burger Patties,Grilling,2,1298.7,2597.4,Mpesa
+500027,2026-09-06 16:27:00,Cheese Slices,Grilling,1,518.7,518.7,Mpesa
+500027,2026-09-06 16:27:00,Ketchup,Grilling,1,388.7,388.7,Card
+500028,2026-09-06 05:55:00,Paper Towels,Cleaning,1,1038.7,1038.7,Card
+500028,2026-09-06 05:55:00,Spaghetti,Pasta Night,1,258.7,258.7,Cash
+500029,2026-09-06 08:13:00,Bananas,Produce,1,206.7,206.7,Mpesa
+500029,2026-09-06 08:13:00,Apples,Produce,1,518.7,518.7,Mpesa
+500029,2026-09-06 08:13:00,Spinach,Produce,1,388.7,388.7,Card
+500030,2026-09-06 07:58:00,Tortilla Chips,Snacks,2,453.7,907.4,Card
+500030,2026-09-06 07:58:00,Salsa,Snacks,1,518.7,518.7,Card
+500030,2026-09-06 07:58:00,Soda 12pk,Snacks,1,908.7,908.7,Card
+500030,2026-09-06 07:58:00,Garlic Bread,Pasta Night,1,388.7,388.7,Mpesa
+500031,2026-09-06 17:51:00,Cheese Slices,Grilling,1,518.7,518.7,Card
+500031,2026-09-06 17:51:00,Ketchup,Grilling,1,388.7,388.7,Mpesa
+500032,2026-09-06 05:48:00,Sponges,Cleaning,1,323.7,323.7,Mpesa
+500032,2026-09-06 05:48:00,Trash Bags,Cleaning,1,1168.7,1168.7,Mpesa
+500033,2026-09-06 17:24:00,Burger Patties,Grilling,1,1298.7,1298.7,Mpesa
+500033,2026-09-06 17:24:00,Buns,Grilling,1,323.7,323.7,Card
+500033,2026-09-06 17:24:00,Cheese Slices,Grilling,1,518.7,518.7,Mpesa
+500033,2026-09-06 17:24:00,Ketchup,Grilling,1,388.7,388.7,Card
+500033,2026-09-06 17:24:00,Diapers,Baby,2,3248.7,6497.4,Cash
+500033,2026-09-06 17:24:00,Baby Wipes,Baby,2,843.7,1687.4,Mpesa
+500033,2026-09-06 17:24:00,Lotion,Baby,2,778.7,1557.4,Mpesa
+500034,2026-09-06 07:25:00,Spaghetti,Pasta Night,1,258.7,258.7,Card
+500034,2026-09-06 07:25:00,Marinara Sauce,Pasta Night,1,453.7,453.7,Mpesa
+500034,2026-09-06 07:25:00,Garlic Bread,Pasta Night,1,388.7,388.7,Mpesa
+500035,2026-09-06 12:59:00,Paper Towels,Cleaning,3,1038.7,3116.1,Mpesa
+500035,2026-09-06 12:59:00,Sponges,Cleaning,1,323.7,323.7,Mpesa
+500035,2026-09-06 12:59:00,Trash Bags,Cleaning,2,1168.7,2337.4,Cash
+500036,2026-09-07 09:19:00,Dish Soap,Cleaning,3,453.7,1361.1,Cash
+500036,2026-09-07 09:19:00,Sponges,Cleaning,1,323.7,323.7,Card
+500037,2026-09-07 15:14:00,Tortilla Chips,Snacks,1,453.7,453.7,Cash
+500037,2026-09-07 15:14:00,Salsa,Snacks,1,518.7,518.7,Cash
+500037,2026-09-07 15:14:00,Guacamole,Snacks,1,583.7,583.7,Mpesa
+500037,2026-09-07 15:14:00,Soda 12pk,Snacks,1,908.7,908.7,Cash
+500037,2026-09-07 15:14:00,Burger Patties,Grilling,2,1298.7,2597.4,Card
+500037,2026-09-07 15:14:00,Buns,Grilling,1,323.7,323.7,Cash
+500037,2026-09-07 15:14:00,Ketchup,Grilling,1,388.7,388.7,Cash
+500038,2026-09-07 12:24:00,Salsa,Snacks,1,518.7,518.7,Mpesa
+500038,2026-09-07 12:24:00,Burger Patties,Grilling,1,1298.7,1298.7,Mpesa
+500038,2026-09-07 12:24:00,Cheese Slices,Grilling,1,518.7,518.7,Mpesa
+500038,2026-09-07 12:24:00,Ketchup,Grilling,1,388.7,388.7,Mpesa
+500039,2026-09-07 14:11:00,Soda 12pk,Snacks,1,908.7,908.7,Cash
+500039,2026-09-07 14:11:00,Burger Patties,Grilling,2,1298.7,2597.4,Cash
+500039,2026-09-07 14:11:00,Buns,Grilling,1,323.7,323.7,Mpesa
+500039,2026-09-07 14:11:00,Cheese Slices,Grilling,1,518.7,518.7,Card
+500040,2026-09-07 10:06:00,Bananas,Produce,1,206.7,206.7,Mpesa
+500040,2026-09-07 10:06:00,Avocado,Produce,1,193.7,193.7,Mpesa
+500040,2026-09-07 10:06:00,Spaghetti,Pasta Night,1,258.7,258.7,Mpesa
+500040,2026-09-07 10:06:00,Marinara Sauce,Pasta Night,1,453.7,453.7,Mpesa
+500040,2026-09-07 10:06:00,Parmesan,Pasta Night,1,713.7,713.7,Cash
+500041,2026-09-07 07:55:00,Marinara Sauce,Pasta Night,2,453.7,907.4,Mpesa
+500041,2026-09-07 07:55:00,Parmesan,Pasta Night,2,713.7,1427.4,Card
+500041,2026-09-07 07:55:00,Cream Cheese,Breakfast,1,362.7,362.7,Card
+500042,2026-09-07 13:50:00,Coffee,Breakfast,1,1168.7,1168.7,Mpesa
+500042,2026-09-07 13:50:00,Creamer,Breakfast,1,427.7,427.7,Cash
+500042,2026-09-07 13:50:00,Bagels,Breakfast,2,518.7,1037.4,Cash
+500042,2026-09-07 13:50:00,Cream Cheese,Breakfast,1,362.7,362.7,Mpesa
+500042,2026-09-07 13:50:00,Salsa,Snacks,1,518.7,518.7,Mpesa
+500043,2026-09-07 15:11:00,Coffee,Breakfast,1,1168.7,1168.7,Mpesa
+500043,2026-09-07 15:11:00,Bagels,Breakfast,1,518.7,518.7,Mpesa
+500044,2026-09-07 08:03:00,Burger Patties,Grilling,2,1298.7,2597.4,Mpesa
+500044,2026-09-07 08:03:00,Cheese Slices,Grilling,1,518.7,518.7,Card
+500044,2026-09-07 08:03:00,Ketchup,Grilling,1,388.7,388.7,Card
+500045,2026-09-07 16:45:00,Apples,Produce,1,518.7,518.7,Mpesa
+500045,2026-09-07 16:45:00,Spinach,Produce,2,388.7,777.4,Mpesa
+500046,2026-09-07 13:09:00,Avocado,Produce,1,193.7,193.7,Cash
+500046,2026-09-07 13:09:00,Diapers,Baby,1,3248.7,3248.7,Mpesa
+500047,2026-09-07 12:01:00,Salsa,Snacks,2,518.7,1037.4,Mpesa
+500047,2026-09-07 12:01:00,Guacamole,Snacks,1,583.7,583.7,Mpesa
+500047,2026-09-07 12:01:00,Soda 12pk,Snacks,1,908.7,908.7,Cash
+500048,2026-09-07 10:02:00,Coffee,Breakfast,1,1168.7,1168.7,Mpesa
+500048,2026-09-07 10:02:00,Creamer,Breakfast,1,427.7,427.7,Card
+500048,2026-09-07 10:02:00,Bagels,Breakfast,1,518.7,518.7,Card
+500048,2026-09-07 10:02:00,Spaghetti,Pasta Night,1,258.7,258.7,Mpesa
+500049,2026-09-07 14:43:00,Baby Wipes,Baby,1,843.7,843.7,Card
+500049,2026-09-07 14:43:00,Baby Food,Baby,3,167.7,503.1,Mpesa
+500049,2026-09-07 14:43:00,Salsa,Snacks,1,518.7,518.7,Card
+500049,2026-09-07 14:43:00,Guacamole,Snacks,3,583.7,1751.1,Card
+500050,2026-09-07 14:41:00,Salsa,Snacks,3,518.7,1556.1,Card
+500050,2026-09-07 14:41:00,Soda 12pk,Snacks,1,908.7,908.7,Mpesa
+500051,2026-09-07 09:20:00,Bananas,Produce,3,206.7,620.1,Cash
+500052,2026-09-07 17:36:00,Spaghetti,Pasta Night,1,258.7,258.7,Mpesa
+500052,2026-09-07 17:36:00,Parmesan,Pasta Night,1,713.7,713.7,Mpesa
+500052,2026-09-07 17:36:00,Garlic Bread,Pasta Night,1,388.7,388.7,Mpesa
+500053,2026-09-07 11:25:00,Buns,Grilling,1,323.7,323.7,Card
+500053,2026-09-07 11:25:00,Ketchup,Grilling,1,388.7,388.7,Card
+500054,2026-09-07 13:24:00,Bananas,Produce,1,206.7,206.7,Mpesa
+500055,2026-09-07 14:36:00,Spaghetti,Pasta Night,1,258.7,258.7,Card
+500056,2026-09-07 08:11:00,Diapers,Baby,2,3248.7,6497.4,Mpesa
+500056,2026-09-07 08:11:00,Baby Wipes,Baby,1,843.7,843.7,Card
+500057,2026-09-07 07:03:00,Paper Towels,Cleaning,1,1038.7,1038.7,Mpesa
+500058,2026-09-08 09:24:00,Baby Wipes,Baby,1,843.7,843.7,Card
+500058,2026-09-08 09:24:00,Lotion,Baby,1,778.7,778.7,Mpesa
+500059,2026-09-08 11:55:00,Diapers,Baby,1,3248.7,3248.7,Cash
+500059,2026-09-08 11:55:00,Spinach,Produce,1,388.7,388.7,Mpesa
+500060,2026-09-08 13:39:00,Dish Soap,Cleaning,1,453.7,453.7,Mpesa
+500060,2026-09-08 13:39:00,Sponges,Cleaning,2,323.7,647.4,Mpesa
+500060,2026-09-08 13:39:00,Trash Bags,Cleaning,1,1168.7,1168.7,Cash
+500060,2026-09-08 13:39:00,Coffee,Breakfast,1,1168.7,1168.7,Cash
+500060,2026-09-08 13:39:00,Cream Cheese,Breakfast,1,362.7,362.7,Mpesa
+500061,2026-09-08 09:43:00,Coffee,Breakfast,1,1168.7,1168.7,Card
+500061,2026-09-08 09:43:00,Creamer,Breakfast,1,427.7,427.7,Cash
+500061,2026-09-08 09:43:00,Bagels,Breakfast,1,518.7,518.7,Card
+500061,2026-09-08 09:43:00,Cream Cheese,Breakfast,2,362.7,725.4,Card
+500061,2026-09-08 09:43:00,Tortilla Chips,Snacks,1,453.7,453.7,Mpesa
+500061,2026-09-08 09:43:00,Soda 12pk,Snacks,1,908.7,908.7,Mpesa
+500062,2026-09-08 10:04:00,Baby Food,Baby,1,167.7,167.7,Cash
+500062,2026-09-08 10:04:00,Lotion,Baby,1,778.7,778.7,Cash
+500062,2026-09-08 10:04:00,Tortilla Chips,Snacks,2,453.7,907.4,Card
+500062,2026-09-08 10:04:00,Salsa,Snacks,1,518.7,518.7,Mpesa
+500062,2026-09-08 10:04:00,Guacamole,Snacks,1,583.7,583.7,Mpesa
+500062,2026-09-08 10:04:00,Soda 12pk,Snacks,1,908.7,908.7,Card
+500063,2026-09-08 11:16:00,Salsa,Snacks,2,518.7,1037.4,Cash
+500063,2026-09-08 11:16:00,Guacamole,Snacks,3,583.7,1751.1,Cash
+500063,2026-09-08 11:16:00,Apples,Produce,1,518.7,518.7,Card
+500064,2026-09-08 12:30:00,Parmesan,Pasta Night,1,713.7,713.7,Card
+500064,2026-09-08 12:30:00,Garlic Bread,Pasta Night,2,388.7,777.4,Mpesa
+500064,2026-09-08 12:30:00,Tortilla Chips,Snacks,1,453.7,453.7,Mpesa
+500064,2026-09-08 12:30:00,Salsa,Snacks,1,518.7,518.7,Cash
+500064,2026-09-08 12:30:00,Guacamole,Snacks,1,583.7,583.7,Card
+500064,2026-09-08 12:30:00,Soda 12pk,Snacks,1,908.7,908.7,Mpesa
+500065,2026-09-08 10:33:00,Bananas,Produce,1,206.7,206.7,Mpesa
+500065,2026-09-08 10:33:00,Sponges,Cleaning,1,323.7,323.7,Card
+500066,2026-09-08 05:46:00,Burger Patties,Grilling,1,1298.7,1298.7,Mpesa
+500066,2026-09-08 05:46:00,Buns,Grilling,1,323.7,323.7,Mpesa
+500066,2026-09-08 05:46:00,Cheese Slices,Grilling,1,518.7,518.7,Card
+500066,2026-09-08 05:46:00,Ketchup,Grilling,1,388.7,388.7,Card
+500066,2026-09-08 05:46:00,Sponges,Cleaning,1,323.7,323.7,Card
+500067,2026-09-08 07:51:00,Trash Bags,Cleaning,1,1168.7,1168.7,Mpesa
+500067,2026-09-08 07:51:00,Avocado,Produce,1,193.7,193.7,Card
+500068,2026-09-08 10:21:00,Spaghetti,Pasta Night,3,258.7,776.1,Mpesa
+500068,2026-09-08 10:21:00,Marinara Sauce,Pasta Night,1,453.7,453.7,Mpesa
+500068,2026-09-08 10:21:00,Parmesan,Pasta Night,1,713.7,713.7,Card
+500069,2026-09-08 15:23:00,Creamer,Breakfast,1,427.7,427.7,Card
+500069,2026-09-08 15:23:00,Bagels,Breakfast,1,518.7,518.7,Cash
+500069,2026-09-08 15:23:00,Cream Cheese,Breakfast,1,362.7,362.7,Card
+500069,2026-09-08 15:23:00,Apples,Produce,1,518.7,518.7,Card
+500070,2026-09-08 13:05:00,Salsa,Snacks,1,518.7,518.7,Mpesa
+500070,2026-09-08 13:05:00,Garlic Bread,Pasta Night,1,388.7,388.7,Mpesa
+500071,2026-09-09 09:34:00,Dish Soap,Cleaning,1,453.7,453.7,Mpesa
+500071,2026-09-09 09:34:00,Sponges,Cleaning,1,323.7,323.7,Mpesa
+500071,2026-09-09 09:34:00,Spaghetti,Pasta Night,1,258.7,258.7,Cash
+500071,2026-09-09 09:34:00,Marinara Sauce,Pasta Night,1,453.7,453.7,Mpesa
+500071,2026-09-09 09:34:00,Parmesan,Pasta Night,1,713.7,713.7,Cash
+500071,2026-09-09 09:34:00,Garlic Bread,Pasta Night,2,388.7,777.4,Card
+500071,2026-09-09 09:34:00,Tortilla Chips,Snacks,1,453.7,453.7,Card
+500072,2026-09-09 11:55:00,Coffee,Breakfast,1,1168.7,1168.7,Card
+500072,2026-09-09 11:55:00,Creamer,Breakfast,1,427.7,427.7,Card
+500072,2026-09-09 11:55:00,Bagels,Breakfast,1,518.7,518.7,Mpesa
+500073,2026-09-09 08:53:00,Cheese Slices,Grilling,1,518.7,518.7,Mpesa
+500073,2026-09-09 08:53:00,Ketchup,Grilling,3,388.7,1166.1,Card
+500073,2026-09-09 08:53:00,Diapers,Baby,1,3248.7,3248.7,Mpesa
+500074,2026-09-09 15:56:00,Coffee,Breakfast,2,1168.7,2337.4,Mpesa
+500074,2026-09-09 15:56:00,Cream Cheese,Breakfast,1,362.7,362.7,Card
+500074,2026-09-09 15:56:00,Paper Towels,Cleaning,1,1038.7,1038.7,Mpesa
+500075,2026-09-09 15:18:00,Tortilla Chips,Snacks,3,453.7,1361.1,Cash
+500075,2026-09-09 15:18:00,Salsa,Snacks,2,518.7,1037.4,Cash
+500075,2026-09-09 15:18:00,Soda 12pk,Snacks,1,908.7,908.7,Cash
+500075,2026-09-09 15:18:00,Avocado,Produce,2,193.7,387.4,Mpesa
+500076,2026-09-09 15:06:00,Parmesan,Pasta Night,1,713.7,713.7,Mpesa
+500076,2026-09-09 15:06:00,Garlic Bread,Pasta Night,3,388.7,1166.1,Cash
+500077,2026-09-09 14:53:00,Guacamole,Snacks,1,583.7,583.7,Mpesa
+500077,2026-09-09 14:53:00,Soda 12pk,Snacks,1,908.7,908.7,Cash
+500078,2026-09-09 17:57:00,Paper Towels,Cleaning,3,1038.7,3116.1,Cash
+500078,2026-09-09 17:57:00,Dish Soap,Cleaning,1,453.7,453.7,Cash
+500078,2026-09-09 17:57:00,Sponges,Cleaning,1,323.7,323.7,Mpesa
+500078,2026-09-09 17:57:00,Trash Bags,Cleaning,2,1168.7,2337.4,Mpesa
+500079,2026-09-09 09:20:00,Burger Patties,Grilling,1,1298.7,1298.7,Cash
+500079,2026-09-09 09:20:00,Buns,Grilling,1,323.7,323.7,Mpesa
+500079,2026-09-09 09:20:00,Cheese Slices,Grilling,1,518.7,518.7,Mpesa
+500079,2026-09-09 09:20:00,Ketchup,Grilling,1,388.7,388.7,Card
+500079,2026-09-09 09:20:00,Bananas,Produce,1,206.7,206.7,Cash
+500079,2026-09-09 09:20:00,Avocado,Produce,1,193.7,193.7,Card
+500079,2026-09-09 09:20:00,Tortilla Chips,Snacks,1,453.7,453.7,Card
+500080,2026-09-09 09:41:00,Coffee,Breakfast,3,1168.7,3506.1,Mpesa
+500080,2026-09-09 09:41:00,Bagels,Breakfast,2,518.7,1037.4,Card
+500080,2026-09-09 09:41:00,Cream Cheese,Breakfast,1,362.7,362.7,Cash
+500080,2026-09-09 09:41:00,Buns,Grilling,2,323.7,647.4,Mpesa
+500080,2026-09-09 09:41:00,Ketchup,Grilling,1,388.7,388.7,Card
+500081,2026-09-09 16:59:00,Bananas,Produce,2,206.7,413.4,Cash
+500081,2026-09-09 16:59:00,Apples,Produce,2,518.7,1037.4,Card
+500081,2026-09-09 16:59:00,Spinach,Produce,1,388.7,388.7,Card
+500081,2026-09-09 16:59:00,Avocado,Produce,1,193.7,193.7,Card
+500082,2026-09-09 07:55:00,Marinara Sauce,Pasta Night,1,453.7,453.7,Mpesa
+500082,2026-09-09 07:55:00,Trash Bags,Cleaning,2,1168.7,2337.4,Mpesa
+500083,2026-09-09 08:55:00,Spaghetti,Pasta Night,1,258.7,258.7,Cash
+500083,2026-09-09 08:55:00,Marinara Sauce,Pasta Night,1,453.7,453.7,Cash
+500083,2026-09-09 08:55:00,Dish Soap,Cleaning,1,453.7,453.7,Cash
+500083,2026-09-09 08:55:00,Tortilla Chips,Snacks,1,453.7,453.7,Cash
+500084,2026-09-09 09:28:00,Diapers,Baby,1,3248.7,3248.7,Card
+500084,2026-09-09 09:28:00,Baby Wipes,Baby,1,843.7,843.7,Card
+500085,2026-09-10 10:42:00,Diapers,Baby,1,3248.7,3248.7,Card
+500085,2026-09-10 10:42:00,Baby Wipes,Baby,1,843.7,843.7,Card
+500085,2026-09-10 10:42:00,Baby Food,Baby,1,167.7,167.7,Card
+500085,2026-09-10 10:42:00,Lotion,Baby,2,778.7,1557.4,Card
+500086,2026-09-10 11:27:00,Bananas,Produce,1,206.7,206.7,Cash
+500086,2026-09-10 11:27:00,Spinach,Produce,1,388.7,388.7,Mpesa
+500086,2026-09-10 11:27:00,Avocado,Produce,1,193.7,193.7,Mpesa
+500086,2026-09-10 11:27:00,Paper Towels,Cleaning,1,1038.7,1038.7,Mpesa
+500086,2026-09-10 11:27:00,Dish Soap,Cleaning,1,453.7,453.7,Card
+500086,2026-09-10 11:27:00,Trash Bags,Cleaning,1,1168.7,1168.7,Mpesa
+500087,2026-09-10 09:50:00,Tortilla Chips,Snacks,1,453.7,453.7,Mpesa
+500087,2026-09-10 09:50:00,Salsa,Snacks,1,518.7,518.7,Card
+500087,2026-09-10 09:50:00,Guacamole,Snacks,2,583.7,1167.4,Mpesa
+500087,2026-09-10 09:50:00,Spaghetti,Pasta Night,1,258.7,258.7,Card
+500087,2026-09-10 09:50:00,Garlic Bread,Pasta Night,3,388.7,1166.1,Mpesa
+500088,2026-09-10 13:43:00,Coffee,Breakfast,1,1168.7,1168.7,Mpesa
+500089,2026-09-10 08:48:00,Bananas,Produce,2,206.7,413.4,Cash
+500090,2026-09-10 05:47:00,Buns,Grilling,1,323.7,323.7,Mpesa
+500090,2026-09-10 05:47:00,Cheese Slices,Grilling,1,518.7,518.7,Mpesa
+500090,2026-09-10 05:47:00,Bagels,Breakfast,1,518.7,518.7,Card
+500091,2026-09-10 12:19:00,Paper Towels,Cleaning,1,1038.7,1038.7,Card
+500091,2026-09-10 12:19:00,Dish Soap,Cleaning,1,453.7,453.7,Mpesa
+500091,2026-09-10 12:19:00,Tortilla Chips,Snacks,2,453.7,907.4,Card
+500091,2026-09-10 12:19:00,Salsa,Snacks,1,518.7,518.7,Mpesa
+500091,2026-09-10 12:19:00,Guacamole,Snacks,1,583.7,583.7,Mpesa
+500091,2026-09-10 12:19:00,Soda 12pk,Snacks,1,908.7,908.7,Card
+500092,2026-09-10 09:57:00,Burger Patties,Grilling,1,1298.7,1298.7,Card
+500092,2026-09-10 09:57:00,Buns,Grilling,1,323.7,323.7,Card
+500092,2026-09-10 09:57:00,Cheese Slices,Grilling,1,518.7,518.7,Card
+500092,2026-09-10 09:57:00,Ketchup,Grilling,1,388.7,388.7,Cash
+500093,2026-09-10 15:33:00,Lotion,Baby,1,778.7,778.7,Card
+500094,2026-09-10 09:07:00,Parmesan,Pasta Night,1,713.7,713.7,Mpesa
+500094,2026-09-10 09:07:00,Garlic Bread,Pasta Night,1,388.7,388.7,Card
+500094,2026-09-10 09:07:00,Tortilla Chips,Snacks,1,453.7,453.7,Mpesa
+500094,2026-09-10 09:07:00,Salsa,Snacks,1,518.7,518.7,Mpesa
+500094,2026-09-10 09:07:00,Guacamole,Snacks,2,583.7,1167.4,Mpesa
+500094,2026-09-10 09:07:00,Soda 12pk,Snacks,2,908.7,1817.4,Mpesa
+500095,2026-09-10 12:28:00,Spaghetti,Pasta Night,1,258.7,258.7,Cash
+500095,2026-09-10 12:28:00,Marinara Sauce,Pasta Night,2,453.7,907.4,Cash
+500095,2026-09-10 12:28:00,Parmesan,Pasta Night,1,713.7,713.7,Card
+500095,2026-09-10 12:28:00,Garlic Bread,Pasta Night,1,388.7,388.7,Mpesa
+500095,2026-09-10 12:28:00,Paper Towels,Cleaning,1,1038.7,1038.7,Mpesa
+500095,2026-09-10 12:28:00,Dish Soap,Cleaning,1,453.7,453.7,Mpesa
+500095,2026-09-10 12:28:00,Sponges,Cleaning,2,323.7,647.4,Mpesa
+500095,2026-09-10 12:28:00,Soda 12pk,Snacks,1,908.7,908.7,Card
+500096,2026-09-10 08:11:00,Tortilla Chips,Snacks,1,453.7,453.7,Card
+500096,2026-09-10 08:11:00,Salsa,Snacks,3,518.7,1556.1,Card
+500096,2026-09-10 08:11:00,Soda 12pk,Snacks,1,908.7,908.7,Mpesa
+500096,2026-09-10 08:11:00,Spaghetti,Pasta Night,2,258.7,517.4,Cash
+500096,2026-09-10 08:11:00,Garlic Bread,Pasta Night,1,388.7,388.7,Card
+500096,2026-09-10 08:11:00,Lotion,Baby,1,778.7,778.7,Card
+500097,2026-09-10 06:12:00,Marinara Sauce,Pasta Night,1,453.7,453.7,Card
+500097,2026-09-10 06:12:00,Parmesan,Pasta Night,1,713.7,713.7,Mpesa
+500097,2026-09-10 06:12:00,Tortilla Chips,Snacks,1,453.7,453.7,Mpesa
+500097,2026-09-10 06:12:00,Guacamole,Snacks,1,583.7,583.7,Mpesa
+500097,2026-09-10 06:12:00,Soda 12pk,Snacks,1,908.7,908.7,Card
+500098,2026-09-10 15:03:00,Marinara Sauce,Pasta Night,2,453.7,907.4,Mpesa
+500098,2026-09-10 15:03:00,Coffee,Breakfast,1,1168.7,1168.7,Mpesa
+500098,2026-09-10 15:03:00,Bagels,Breakfast,1,518.7,518.7,Mpesa
+500099,2026-09-11 12:49:00,Bananas,Produce,1,206.7,206.7,Mpesa
+500099,2026-09-11 12:49:00,Spinach,Produce,1,388.7,388.7,Cash
+500100,2026-09-11 10:22:00,Bagels,Breakfast,1,518.7,518.7,Card
+500101,2026-09-11 10:29:00,Baby Food,Baby,1,167.7,167.7,Mpesa
+500101,2026-09-11 10:29:00,Burger Patties,Grilling,1,1298.7,1298.7,Mpesa
+500101,2026-09-11 10:29:00,Buns,Grilling,1,323.7,323.7,Mpesa
+500101,2026-09-11 10:29:00,Cheese Slices,Grilling,1,518.7,518.7,Mpesa
+500101,2026-09-11 10:29:00,Ketchup,Grilling,1,388.7,388.7,Mpesa
+500102,2026-09-11 07:54:00,Spaghetti,Pasta Night,1,258.7,258.7,Mpesa
+500102,2026-09-11 07:54:00,Marinara Sauce,Pasta Night,3,453.7,1361.1,Mpesa
+500102,2026-09-11 07:54:00,Parmesan,Pasta Night,1,713.7,713.7,Card
+500102,2026-09-11 07:54:00,Garlic Bread,Pasta Night,2,388.7,777.4,Card
+500103,2026-09-11 08:34:00,Sponges,Cleaning,1,323.7,323.7,Mpesa
+500103,2026-09-11 08:34:00,Trash Bags,Cleaning,1,1168.7,1168.7,Mpesa
+500103,2026-09-11 08:34:00,Diapers,Baby,1,3248.7,3248.7,Card
+500103,2026-09-11 08:34:00,Baby Wipes,Baby,1,843.7,843.7,Card
+500103,2026-09-11 08:34:00,Baby Food,Baby,3,167.7,503.1,Cash
+500104,2026-09-11 09:38:00,Coffee,Breakfast,1,1168.7,1168.7,Card
+500104,2026-09-11 09:38:00,Creamer,Breakfast,1,427.7,427.7,Mpesa
+500104,2026-09-11 09:38:00,Bagels,Breakfast,1,518.7,518.7,Mpesa
+500104,2026-09-11 09:38:00,Buns,Grilling,1,323.7,323.7,Card
+500104,2026-09-11 09:38:00,Cheese Slices,Grilling,1,518.7,518.7,Mpesa
+500105,2026-09-11 14:39:00,Bagels,Breakfast,1,518.7,518.7,Card
+500105,2026-09-11 14:39:00,Cream Cheese,Breakfast,1,362.7,362.7,Cash
+500106,2026-09-11 07:49:00,Tortilla Chips,Snacks,2,453.7,907.4,Card
+500106,2026-09-11 07:49:00,Soda 12pk,Snacks,1,908.7,908.7,Mpesa
+500106,2026-09-11 07:49:00,Burger Patties,Grilling,1,1298.7,1298.7,Card
+500106,2026-09-11 07:49:00,Buns,Grilling,2,323.7,647.4,Mpesa
+500106,2026-09-11 07:49:00,Cheese Slices,Grilling,1,518.7,518.7,Card
+500106,2026-09-11 07:49:00,Ketchup,Grilling,2,388.7,777.4,Cash
+500107,2026-09-11 07:48:00,Dish Soap,Cleaning,1,453.7,453.7,Mpesa
+500108,2026-09-11 14:47:00,Apples,Produce,1,518.7,518.7,Cash
+500108,2026-09-11 14:47:00,Spinach,Produce,1,388.7,388.7,Cash
+500108,2026-09-11 14:47:00,Avocado,Produce,2,193.7,387.4,Mpesa
+500108,2026-09-11 14:47:00,Guacamole,Snacks,1,583.7,583.7,Mpesa
+500109,2026-09-11 17:14:00,Paper Towels,Cleaning,1,1038.7,1038.7,Mpesa
+500109,2026-09-11 17:14:00,Dish Soap,Cleaning,1,453.7,453.7,Mpesa
+500109,2026-09-11 17:14:00,Sponges,Cleaning,1,323.7,323.7,Mpesa
+500109,2026-09-11 17:14:00,Trash Bags,Cleaning,1,1168.7,1168.7,Card
+500110,2026-09-11 17:46:00,Cream Cheese,Breakfast,1,362.7,362.7,Mpesa
+500110,2026-09-11 17:46:00,Bananas,Produce,2,206.7,413.4,Mpesa
+500110,2026-09-11 17:46:00,Avocado,Produce,1,193.7,193.7,Cash
+500111,2026-09-12 17:32:00,Tortilla Chips,Snacks,1,453.7,453.7,Mpesa
+500111,2026-09-12 17:32:00,Salsa,Snacks,2,518.7,1037.4,Cash
+500111,2026-09-12 17:32:00,Guacamole,Snacks,3,583.7,1751.1,Mpesa
+500111,2026-09-12 17:32:00,Soda 12pk,Snacks,2,908.7,1817.4,Mpesa
+500111,2026-09-12 17:32:00,Bananas,Produce,1,206.7,206.7,Card
+500111,2026-09-12 17:32:00,Apples,Produce,1,518.7,518.7,Card
+500111,2026-09-12 17:32:00,Buns,Grilling,1,323.7,323.7,Cash
+500112,2026-09-12 07:01:00,Creamer,Breakfast,2,427.7,855.4,Card
+500112,2026-09-12 07:01:00,Bagels,Breakfast,1,518.7,518.7,Cash
+500112,2026-09-12 07:01:00,Sponges,Cleaning,1,323.7,323.7,Mpesa
+500113,2026-09-12 07:38:00,Tortilla Chips,Snacks,1,453.7,453.7,Mpesa
+500113,2026-09-12 07:38:00,Salsa,Snacks,1,518.7,518.7,Card
+500113,2026-09-12 07:38:00,Guacamole,Snacks,1,583.7,583.7,Cash
+500113,2026-09-12 07:38:00,Creamer,Breakfast,1,427.7,427.7,Cash
+500113,2026-09-12 07:38:00,Bagels,Breakfast,1,518.7,518.7,Mpesa
+500114,2026-09-12 12:01:00,Creamer,Breakfast,1,427.7,427.7,Mpesa
+500114,2026-09-12 12:01:00,Bagels,Breakfast,2,518.7,1037.4,Card
+500114,2026-09-12 12:01:00,Spaghetti,Pasta Night,1,258.7,258.7,Mpesa
+500114,2026-09-12 12:01:00,Marinara Sauce,Pasta Night,3,453.7,1361.1,Cash
+500114,2026-09-12 12:01:00,Parmesan,Pasta Night,1,713.7,713.7,Cash
+500114,2026-09-12 12:01:00,Garlic Bread,Pasta Night,1,388.7,388.7,Mpesa
+500114,2026-09-12 12:01:00,Avocado,Produce,1,193.7,193.7,Card
+500115,2026-09-12 15:25:00,Burger Patties,Grilling,1,1298.7,1298.7,Card
+500115,2026-09-12 15:25:00,Buns,Grilling,2,323.7,647.4,Mpesa
+500115,2026-09-12 15:25:00,Cheese Slices,Grilling,1,518.7,518.7,Cash
+500115,2026-09-12 15:25:00,Ketchup,Grilling,1,388.7,388.7,Card
+500116,2026-09-12 14:19:00,Coffee,Breakfast,1,1168.7,1168.7,Cash
+500116,2026-09-12 14:19:00,Creamer,Breakfast,1,427.7,427.7,Mpesa
+500116,2026-09-12 14:19:00,Bagels,Breakfast,1,518.7,518.7,Cash
+500116,2026-09-12 14:19:00,Cream Cheese,Breakfast,1,362.7,362.7,Mpesa
+500117,2026-09-12 09:52:00,Tortilla Chips,Snacks,2,453.7,907.4,Mpesa
+500117,2026-09-12 09:52:00,Salsa,Snacks,2,518.7,1037.4,Cash
+500117,2026-09-12 09:52:00,Guacamole,Snacks,1,583.7,583.7,Mpesa
+500117,2026-09-12 09:52:00,Soda 12pk,Snacks,1,908.7,908.7,Mpesa
+500118,2026-09-12 10:49:00,Coffee,Breakfast,1,1168.7,1168.7,Cash
+500118,2026-09-12 10:49:00,Bagels,Breakfast,1,518.7,518.7,Cash
+500118,2026-09-12 10:49:00,Cream Cheese,Breakfast,1,362.7,362.7,Card
+500119,2026-09-12 13:46:00,Cheese Slices,Grilling,2,518.7,1037.4,Card
+500120,2026-09-12 13:47:00,Bananas,Produce,2,206.7,413.4,Mpesa
+500120,2026-09-12 13:47:00,Avocado,Produce,1,193.7,193.7,Mpesa
+500120,2026-09-12 13:47:00,Cream Cheese,Breakfast,1,362.7,362.7,Mpesa
+500121,2026-09-12 13:19:00,Diapers,Baby,2,3248.7,6497.4,Card
+500121,2026-09-12 13:19:00,Baby Food,Baby,1,167.7,167.7,Card
+500121,2026-09-12 13:19:00,Lotion,Baby,1,778.7,778.7,Card
+500121,2026-09-12 13:19:00,Burger Patties,Grilling,1,1298.7,1298.7,Card
+500121,2026-09-12 13:19:00,Buns,Grilling,1,323.7,323.7,Mpesa
+500122,2026-09-12 11:33:00,Paper Towels,Cleaning,1,1038.7,1038.7,Mpesa
+500122,2026-09-12 11:33:00,Trash Bags,Cleaning,1,1168.7,1168.7,Mpesa
+500122,2026-09-12 11:33:00,Garlic Bread,Pasta Night,1,388.7,388.7,Card
+500123,2026-09-12 15:30:00,Coffee,Breakfast,1,1168.7,1168.7,Mpesa
+500123,2026-09-12 15:30:00,Creamer,Breakfast,2,427.7,855.4,Cash
+500124,2026-09-12 07:56:00,Spaghetti,Pasta Night,1,258.7,258.7,Mpesa
+500124,2026-09-12 07:56:00,Garlic Bread,Pasta Night,1,388.7,388.7,Mpesa
+500124,2026-09-12 07:56:00,Marinara Sauce,Pasta Night,1,453.7,453.7,Mpesa
+500125,2026-09-12 10:53:00,Baby Food,Baby,1,167.7,167.7,Card
+500125,2026-09-12 10:53:00,Lotion,Baby,1,778.7,778.7,Card
+500125,2026-09-12 10:53:00,Tortilla Chips,Snacks,2,453.7,907.4,Mpesa
+500125,2026-09-12 10:53:00,Salsa,Snacks,1,518.7,518.7,Mpesa
+500126,2026-09-12 09:24:00,Tortilla Chips,Snacks,1,453.7,453.7,Card
+500126,2026-09-12 09:24:00,Salsa,Snacks,3,518.7,1556.1,Mpesa
+500126,2026-09-12 09:24:00,Guacamole,Snacks,1,583.7,583.7,Cash
+500126,2026-09-12 09:24:00,Soda 12pk,Snacks,1,908.7,908.7,Card
+500126,2026-09-12 09:24:00,Parmesan,Pasta Night,1,713.7,713.7,Mpesa
+500127,2026-09-12 15:17:00,Spaghetti,Pasta Night,1,258.7,258.7,Mpesa
+500127,2026-09-12 15:17:00,Marinara Sauce,Pasta Night,3,453.7,1361.1,Cash
+500127,2026-09-12 15:17:00,Cream Cheese,Breakfast,1,362.7,362.7,Mpesa
+500128,2026-09-12 12:05:00,Diapers,Baby,1,3248.7,3248.7,Mpesa
+500128,2026-09-12 12:05:00,Baby Food,Baby,2,167.7,335.4,Cash
+500128,2026-09-12 12:05:00,Lotion,Baby,1,778.7,778.7,Cash
+500129,2026-09-12 11:00:00,Salsa,Snacks,1,518.7,518.7,Cash
+500129,2026-09-12 11:00:00,Soda 12pk,Snacks,1,908.7,908.7,Card
+500129,2026-09-12 11:00:00,Buns,Grilling,1,323.7,323.7,Mpesa
+500129,2026-09-12 11:00:00,Cheese Slices,Grilling,2,518.7,1037.4,Mpesa
+500129,2026-09-12 11:00:00,Ketchup,Grilling,3,388.7,1166.1,Card
+500130,2026-09-12 14:01:00,Baby Wipes,Baby,1,843.7,843.7,Card
+500130,2026-09-12 14:01:00,Lotion,Baby,1,778.7,778.7,Mpesa
+500131,2026-09-12 05:28:00,Sponges,Cleaning,3,323.7,971.1,Cash
+500131,2026-09-12 05:28:00,Paper Towels,Cleaning,1,1038.7,1038.7,Mpesa
+500131,2026-09-12 05:28:00,Dish Soap,Cleaning,1,453.7,453.7,Mpesa
+500131,2026-09-12 05:28:00,Trash Bags,Cleaning,1,1168.7,1168.7,Mpesa
+500132,2026-09-12 10:47:00,Tortilla Chips,Snacks,3,453.7,1361.1,Mpesa
+500132,2026-09-12 10:47:00,Salsa,Snacks,1,518.7,518.7,Mpesa
+500132,2026-09-12 10:47:00,Paper Towels,Cleaning,1,1038.7,1038.7,Mpesa
+500132,2026-09-12 10:47:00,Dish Soap,Cleaning,1,453.7,453.7,Mpesa
+500133,2026-09-12 10:13:00,Coffee,Breakfast,2,1168.7,2337.4,Card
+500133,2026-09-12 10:13:00,Creamer,Breakfast,1,427.7,427.7,Card
+500133,2026-09-12 10:13:00,Cream Cheese,Breakfast,1,362.7,362.7,Card
+500134,2026-09-12 16:54:00,Paper Towels,Cleaning,1,1038.7,1038.7,Cash
+500135,2026-09-12 17:53:00,Dish Soap,Cleaning,1,453.7,453.7,Mpesa
+500135,2026-09-12 17:53:00,Sponges,Cleaning,1,323.7,323.7,Mpesa
+500135,2026-09-12 17:53:00,Burger Patties,Grilling,2,1298.7,2597.4,Cash
+500136,2026-09-12 13:18:00,Tortilla Chips,Snacks,1,453.7,453.7,Mpesa
+500136,2026-09-12 13:18:00,Guacamole,Snacks,1,583.7,583.7,Cash
+500136,2026-09-12 13:18:00,Lotion,Baby,3,778.7,2336.1,Mpesa
+500137,2026-09-13 05:56:00,Burger Patties,Grilling,1,1298.7,1298.7,Cash
+500137,2026-09-13 05:56:00,Buns,Grilling,1,323.7,323.7,Mpesa
+500137,2026-09-13 05:56:00,Cheese Slices,Grilling,1,518.7,518.7,Cash
+500137,2026-09-13 05:56:00,Ketchup,Grilling,1,388.7,388.7,Card
+500138,2026-09-13 14:22:00,Parmesan,Pasta Night,1,713.7,713.7,Cash
+500138,2026-09-13 14:22:00,Garlic Bread,Pasta Night,1,388.7,388.7,Mpesa
+500138,2026-09-13 14:22:00,Bananas,Produce,1,206.7,206.7,Card
+500138,2026-09-13 14:22:00,Avocado,Produce,1,193.7,193.7,Cash
+500138,2026-09-13 14:22:00,Tortilla Chips,Snacks,1,453.7,453.7,Card
+500139,2026-09-13 10:48:00,Dish Soap,Cleaning,1,453.7,453.7,Card
+500139,2026-09-13 10:48:00,Sponges,Cleaning,1,323.7,323.7,Card
+500139,2026-09-13 10:48:00,Trash Bags,Cleaning,2,1168.7,2337.4,Mpesa
+500140,2026-09-13 08:09:00,Buns,Grilling,2,323.7,647.4,Card
+500140,2026-09-13 08:09:00,Paper Towels,Cleaning,2,1038.7,2077.4,Card
+500140,2026-09-13 08:09:00,Sponges,Cleaning,1,323.7,323.7,Cash
+500140,2026-09-13 08:09:00,Trash Bags,Cleaning,1,1168.7,1168.7,Mpesa
+500141,2026-09-13 08:53:00,Marinara Sauce,Pasta Night,2,453.7,907.4,Mpesa
+500141,2026-09-13 08:53:00,Parmesan,Pasta Night,2,713.7,1427.4,Cash
+500142,2026-09-13 14:41:00,Marinara Sauce,Pasta Night,1,453.7,453.7,Cash
+500142,2026-09-13 14:41:00,Buns,Grilling,2,323.7,647.4,Mpesa
+500142,2026-09-13 14:41:00,Cheese Slices,Grilling,1,518.7,518.7,Card
+500142,2026-09-13 14:41:00,Ketchup,Grilling,1,388.7,388.7,Mpesa
+500143,2026-09-13 10:50:00,Burger Patties,Grilling,1,1298.7,1298.7,Mpesa
+500144,2026-09-13 09:22:00,Spaghetti,Pasta Night,1,258.7,258.7,Mpesa
+500145,2026-09-13 13:24:00,Salsa,Snacks,1,518.7,518.7,Mpesa
+500145,2026-09-13 13:24:00,Guacamole,Snacks,1,583.7,583.7,Card
+500145,2026-09-13 13:24:00,Soda 12pk,Snacks,1,908.7,908.7,Mpesa
+500146,2026-09-13 13:36:00,Buns,Grilling,1,323.7,323.7,Cash
+500147,2026-09-13 17:21:00,Spaghetti,Pasta Night,1,258.7,258.7,Cash
